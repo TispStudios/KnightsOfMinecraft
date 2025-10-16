@@ -1,0 +1,66 @@
+Debug: false
+LootBonusPermissions: true
+ReplaceMobLoot: false
+OnlyDropLootWhenKilledByPlayer: false
+OnlyDropExpWhenKilledByPlayer: false
+MobLootDropPercentage: 100.0
+LootingBonusPerLevel: 0.0
+MobTypes: false
+NamedMobs: false
+RestrictAll: false
+LootBagKey: '&7Loot Bag'
+MinimumTierNotification: 0
+SetChestsAsUnlockable: false
+DivideMoneyAmountBy100: false
+PlaySoundOnAutoLoot: true
+UseBreakAndRespawn: false
+PlaySoundOnChestBreak: true
+ShuffleLoot: false
+AllowDuplicateItemsFromCollections: false
+ForgetInventoryTime: 5
+UnlinkGlobalChestsThatNeverReset: false
+ApplyCooldownToCommandLoot: false
+AutoSavePeriod: 300
+AutoBreakOnPunch: false
+ChestName: '&4Loot Chest'
+MythicDropsTierColor: '&6'
+UseDamageTags: false
+<dam>: '&c+<amount> Damage'
+<holy>: '&e+<amount> Holy Damage'
+<fire>: '&6+<amount> Fire Damage'
+<bug>: '&2+<amount> Bug Damage'
+<thorns>: '&4+<amount> Thorns'
+<def>: '&9+<amount> Defense'
+<firedef>: '&6+<amount> Fire Defense'
+<rangedef>: '&a+<amount> Range Defense'
+<blastdef>: '&c+<amount> Blast Defense'
+<falldef>: '&b+<amount> Fall Defense'
+Messages:
+  Permission: '&cYou do not have permission to loot that.'
+  ExperienceLooted: '&5You have gained &6<exp>&5 experience!'
+  MoneyLooted: '&5You have gained &6<money>&5!'
+  MoneyCharged: '&5You have been charged &6<money>&5!'
+  InsufficientFunds: '&cYou need &6<money>&c to loot this.'
+  AutoLoot: '&5Loot has been added to your inventory!'
+  Overflow: '&cYour inventory is full!'
+  ChestTimeRemaining: '&5You may loot this chest again in &6<time>&5.'
+  EmptyChestTimeRemaining: '&5This chest will refill in &6<time>&5.'
+  CommandTimeRemaining: '&5You may use this command again in &6<time>&5.'
+  DispenserTimeRemaining: '&5You may use this dispenser again in &6<time>&5.'
+  MobTimeRemaining: '&5You may loot this mob again in &6<time>&5.'
+  MobDroppedMoney: '&5<mob> &5dropped &6<money>&5!'
+  MobDroppedItem: '&5<mob> &5dropped &6<item>&5!'
+  MobDroppedExperience: '&5<mob> &5dropped &6<exp>&5 experience!'
+  LootMessage: '&5You received &6<item>&5!'
+  LootBroadcast: '&6<player>&5 looted &6<loot>&5!'
+Defaults:
+  GlobalReset: false
+  RoundDownTime: false
+  ItemsPerColl: '1'
+  AutoLoot: false
+  BreakAndRespawn: false
+  ResetTime:
+    Days: 0
+    Hours: 0
+    Minutes: 0
+    Seconds: 0
